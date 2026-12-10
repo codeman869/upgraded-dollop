@@ -282,20 +282,6 @@ fn add_possible_connection(index: usize) -> u8 {
     }
 }
 
-/* fn add_possible_trace(trace_direction: u8) -> u8 {
-    if trace_direction == NORTH {
-        SOUTH
-    } else if trace_direction == EAST {
-       WEST
-    } else if trace_direction == SOUTH {
-        NORTH
-    } else {
-        EAST
-    } 
-}
-    */
-
-
 #[cfg(test)]
 mod tests {
 
